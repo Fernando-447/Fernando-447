@@ -1,5 +1,9 @@
 <div align="center">
 
+<!-- Si subes tu banner al repo, descomenta esta línea y borra el <pre> de arriba:
+<img src="./banner.jpg" width="100%" alt="Banner Fernando Vega Negrete" />
+-->
+
 <pre>
   ███████╗███████╗██████╗ ███╗   ██╗ █████╗ ███╗   ██╗██████╗  ██████╗ 
   ██╔════╝██╔════╝██╔══██╗████╗  ██║██╔══██╗████╗  ██║██╔══██╗██╔═══██╗
@@ -8,10 +12,6 @@
   ██║     ███████╗██║  ██║██║ ╚████║██║  ██║██║ ╚████║██████╔╝╚██████╔╝
   ╚═╝     ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ 
 </pre>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090d16,50:dc2626,100:111827&height=130&section=header&text=MULTIPLATFORM%20DEVELOPER%20%7C%20NETWORKING%20%26%20L2%20SUPPORT&fontSize=19&fontColor=ffffff&fontAlignY=45" width="100%" alt="Header" />
-
-<br>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=900&color=F87171&center=true&vCenter=true&width=750&lines=Desarrollador+de+Software+Multiplataforma+%7C+Kotlin+%26+Java;APIs+REST%2C+Oracle+SQL%2C+MySQL+%26+MongoDB;Redes+Cisco%2C+Ciberseguridad%2C+Linux+%26+Soporte+Nivel+2" alt="Typing SVG" />
@@ -28,7 +28,7 @@
 Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e Innovación Digital** en la **Universidad Tecnológica del Norte de Guanajuato (UTNG)**. Cuento con experiencia en el ciclo completo de desarrollo de aplicaciones móviles, web y de escritorio bajo arquitecturas limpias (**MVVM**, **MVC**, **DAO**), diseño y validación de **APIs RESTful**, administración de bases de datos relacionales y NoSQL, configuración de infraestructura de redes y ciberseguridad, y operación de soporte técnico.
 
 - 🎓 **Formación:** Ingeniería en TI e Innovación Digital · T.S.U. en Desarrollo de Software Multiplataforma — **UTNG**.
-- 🛡️ **Experiencia Laboral:** Analista de Soporte Técnico Nivel 2 en **Indra Sistemas México (Minsait)** — diagnóstico y resolución de incidencias en producción, auditoría de endpoints REST con **Postman** y consultas analíticas en **Oracle SQL**.
+- 🛡️ **Experiencia Laboral:** Becario de Soporte Técnico en **Indra Sistemas México (Minsait)** — diagnóstico y resolución de incidencias en producción, auditoría de endpoints REST con **Postman** y consultas analíticas en **Oracle SQL**.
 - 🚀 **Desarrollo Full-Stack & Móvil:** Construcción del ecosistema **PurificApp** (Android nativo, Backend REST y Web SaaS) y sistemas administrativos de escritorio.
 - 🔐 **Certificaciones e Idiomas:** Certificación en **Ciberseguridad de Google**, **CCNA** (Cisco Networking Academy), **Mendix Rapid Developer**, certificación **DELF B1** en francés.
 
@@ -66,10 +66,10 @@ Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e 
 
 ## 📂 Proyectos e Implementaciones Destacadas
 
-* 📱 **PurificApp — Aplicación Móvil Android:** App nativa desarrollada en **Kotlin** y **Jetpack Compose** bajo arquitectura **MVVM**, con consumo de APIs mediante **Retrofit**, autenticación segura con **JWT** y servicios de geolocalización.
-* ⚙️ **PurificApp-API — Backend & Servicios REST:** API RESTful construida con **Kotlin** y **Ktor**, control de acceso basado en roles, validación de tokens y persistencia relacional con **Exposed**.
-* 🌐 **PurificApp-Web — Plataforma SaaS:** Aplicación web administrativa desarrollada con **React**, **Vite**, **Node.js** y **Express** para la gestión operativa de pedidos, clientes y rutas.
-* 📦 **Sistema de Gestión de Inventario (Escritorio):** Software desarrollado en **Java** implementando arquitectura **MVC + Patrón DAO**, conexión **JDBC** a **MySQL** normalizado y generación de reportes.
+- 📱 **PurificApp — Aplicación Móvil Android:** App nativa desarrollada en **Kotlin** y **Jetpack Compose** bajo arquitectura **MVVM**, con consumo de APIs mediante **Retrofit**, autenticación segura con **JWT** y servicios de geolocalización.
+- ⚙️ **PurificApp-API — Backend & Servicios REST:** API RESTful construida con **Kotlin** y **Ktor**, control de acceso basado en roles, validación de tokens y persistencia relacional con **Exposed**.
+- 🌐 **PurificApp-Web — Plataforma SaaS:** Aplicación web administrativa desarrollada con **React**, **Vite**, **Node.js** y **Express** para la gestión operativa de pedidos, clientes y rutas.
+- 📦 **Sistema de Gestión de Inventario (Escritorio):** Software desarrollado en **Java** implementando arquitectura **MVC + Patrón DAO**, conexión **JDBC** a **MySQL** normalizado y generación de reportes.
 
 `✦ ─────────────────────── 📊 ─────────────────────── ✦`
 
@@ -85,10 +85,11 @@ Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e 
 ## 📬 Contacto
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/fernando-vega-negrete" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-991B1B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/fernando-vega-negrete">
+    <img src="https://img.shields.io/badge/LINKEDIN-991B1B?style=for-the-badge&logoColor=white" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:fvn5520902000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
 </div>
