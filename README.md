@@ -64,7 +64,7 @@ Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e 
 
 `✦ ─────────────────────── 🚀 ─────────────────────── ✦`
 
-## 📂 Proyectos e Implementaciones Destacadas
+## 📂 Proyectos e Implementaciones
 
 - 📱 **PurificApp — Aplicación Móvil Android:** App nativa desarrollada en **Kotlin** y **Jetpack Compose** bajo arquitectura **MVVM**, con consumo de APIs mediante **Retrofit**, autenticación segura con **JWT** y servicios de geolocalización.
 - ⚙️ **PurificApp-API — Backend & Servicios REST:** API RESTful construida con **Kotlin** y **Ktor**, control de acceso basado en roles, validación de tokens y persistencia relacional con **Exposed**.
