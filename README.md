@@ -25,12 +25,12 @@
 
 ## 👨‍💻 Perfil Profesional
 
-Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e Innovación Digital** (7.º cuatrimestre) en la **Universidad Tecnológica del Norte de Guanajuato (UTNG)**. Cuento con experiencia en el ciclo completo de desarrollo de aplicaciones móviles, web y de escritorio bajo arquitecturas limpias (**MVVM**, **MVC**, **DAO**), diseño y validación de **APIs RESTful**, administración de bases de datos relacionales y NoSQL, configuración de infraestructura de redes y ciberseguridad, y operación de soporte técnico.
+Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e Innovación Digital** en la **Universidad Tecnológica del Norte de Guanajuato (UTNG)**. Cuento con experiencia en el ciclo completo de desarrollo de aplicaciones móviles, web y de escritorio bajo arquitecturas limpias (**MVVM**, **MVC**, **DAO**), diseño y validación de **APIs RESTful**, administración de bases de datos relacionales y NoSQL, configuración de infraestructura de redes y ciberseguridad, y operación de soporte técnico.
 
 - 🎓 **Formación:** Ingeniería en TI e Innovación Digital · T.S.U. en Desarrollo de Software Multiplataforma — **UTNG**.
 - 🛡️ **Experiencia Laboral:** Analista de Soporte Técnico Nivel 2 en **Indra Sistemas México (Minsait)** — diagnóstico y resolución de incidencias en producción, auditoría de endpoints REST con **Postman** y consultas analíticas en **Oracle SQL**.
 - 🚀 **Desarrollo Full-Stack & Móvil:** Construcción del ecosistema **PurificApp** (Android nativo, Backend REST y Web SaaS) y sistemas administrativos de escritorio.
-- 🔐 **Certificaciones e Idiomas:** Certificación en **Ciberseguridad de Google**, **CCNA** (Cisco Networking Academy), **Mendix Rapid Developer**, certificación **DELF B1** en francés y 1.er lugar de generación.
+- 🔐 **Certificaciones e Idiomas:** Certificación en **Ciberseguridad de Google**, **CCNA** (Cisco Networking Academy), **Mendix Rapid Developer**, certificación **DELF B1** en francés.
 
 `✦ ─────────────────────── ⚙️ ─────────────────────── ✦`
 
@@ -57,7 +57,6 @@ Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e 
 
 ### 🔐 Redes, Ciberseguridad e Infraestructura
 ![Cisco](https://img.shields.io/badge/Cisco_IOS_(VLAN_%7C_VTP_%7C_SSHv2_%7C_DAI)-7F1D1D?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark_%7C_Packet_Analysis-111827?style=for-the-badge&logo=wireshark&logoColor=F87171)
 ![Security](https://img.shields.io/badge/Parrot_OS_%7C_VirtualBox_%7C_JWT-450A0A?style=for-the-badge&logo=kalilinux&logoColor=FCA5A5)
 ![Servers](https://img.shields.io/badge/Ubuntu_Server_%7C_SSH_%7C_Ollama-0F172A?style=for-the-badge&logo=ubuntu&logoColor=F87171)
 
@@ -71,7 +70,6 @@ Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e 
 * ⚙️ **PurificApp-API — Backend & Servicios REST:** API RESTful construida con **Kotlin** y **Ktor**, control de acceso basado en roles, validación de tokens y persistencia relacional con **Exposed**.
 * 🌐 **PurificApp-Web — Plataforma SaaS:** Aplicación web administrativa desarrollada con **React**, **Vite**, **Node.js** y **Express** para la gestión operativa de pedidos, clientes y rutas.
 * 📦 **Sistema de Gestión de Inventario (Escritorio):** Software desarrollado en **Java** implementando arquitectura **MVC + Patrón DAO**, conexión **JDBC** a **MySQL** normalizado y generación de reportes.
-* 🌐 **Infraestructura y Seguridad de Red (Cisco IOS):** Diseño e implementación de topologías empresariales con switches multicapa y routers Cisco (Inter-VLAN routing, 802.1Q trunking, VTP, PortFast, SSH v2, DHCP Snooping, Dynamic ARP Inspection y subnetting IPv4/IPv6).
 
 `✦ ─────────────────────── 📊 ─────────────────────── ✦`
 
