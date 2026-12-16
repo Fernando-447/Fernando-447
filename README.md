@@ -1,95 +1,89 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Fernando Vega Negrete — Full-Stack Developer, Web &amp; Mobile" />
+</p>
 
-<!-- Si subes tu banner al repo, descomenta esta línea y borra el <pre> de arriba:
-<img src="./banner.jpg" width="100%" alt="Banner Fernando Vega Negrete" />
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/fernando-vega-negrete"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:fvn5520902000@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to-freelance_projects-16A34A?style=flat-square" alt="Open to freelance projects" />
+  <img src="https://img.shields.io/badge/Based_in-Mexico_🇲🇽-1F2937?style=flat-square" alt="Based in Mexico" />
+</p>
 
-<pre>
-  ███████╗███████╗██████╗ ███╗   ██╗ █████╗ ███╗   ██╗██████╗  ██████╗ 
-  ██╔════╝██╔════╝██╔══██╗████╗  ██║██╔══██╗████╗  ██║██╔══██╗██╔═══██╗
-  █████╗  █████╗  ██████╔╝██╔██╗ ██║███████║██╔██╗ ██║██║  ██║██║   ██║
-  ██╔══╝  ██╔══╝  ██╔══██╗██║╚██╗██║██╔══██║██║╚██╗██║██║  ██║██║   ██║
-  ██║     ███████╗██║  ██║██║ ╚████║██║  ██║██║ ╚████║██████╔╝╚██████╔╝
-  ╚═╝     ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ 
-</pre>
+---
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=900&color=F87171&center=true&vCenter=true&width=750&lines=Desarrollador+de+Software+Multiplataforma+%7C+Kotlin+%26+Java;APIs+REST%2C+Oracle+SQL%2C+MySQL+%26+MongoDB;Redes+Cisco%2C+Ciberseguridad%2C+Linux+%26+Soporte+Nivel+2" alt="Typing SVG" />
-</a>
+### 👋 About me
 
-<br>
+I build **complete products end to end**: React web apps, native Android apps in Kotlin, and the REST APIs and databases that connect them.
 
-`✦ ─────────────────────── ⚡ ─────────────────────── ✦`
+- 💼 **Level 2 Technical Support Analyst (intern)** at **Indra – Minsait** on a project for Telcel: production incidents under SLAs, REST endpoint testing with Postman and analytical queries in Oracle SQL.
+- 🎓 **IT & Digital Innovation Engineering** student at UTNG, specialized in Multiplatform Software Development.
+- 🔐 Security-minded developer with **Google Cybersecurity** and **Cisco Networking Academy** training.
+- 🌎 Native Spanish speaker · French (DELF B1)
 
-</div>
+---
 
-## 👨‍💻 Perfil Profesional
+### 🚀 Featured projects
 
-Desarrollador de Software Multiplataforma y estudiante de **Ingeniería en TI e Innovación Digital** en la **Universidad Tecnológica del Norte de Guanajuato (UTNG)**. Cuento con experiencia en el ciclo completo de desarrollo de aplicaciones móviles, web y de escritorio bajo arquitecturas limpias (**MVVM**, **MVC**, **DAO**), diseño y validación de **APIs RESTful**, administración de bases de datos relacionales y NoSQL, configuración de infraestructura de redes y ciberseguridad, y operación de soporte técnico.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fernando-447/GestorTienda"><img src="./assets/intelipro.jpg" alt="InteliPro" /></a>
+      <h4>🛒 <a href="https://github.com/Fernando-447/GestorTienda">InteliPro — Retail Chain Management</a></h4>
+      Online store with cart, card checkout and receipts, point of sale, analytics dashboards and staff management for 10 branches. JWT auth with 4 roles.
+      <br><br>
+      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fernando-447/PurificApp"><img src="./assets/purificapp.jpg" alt="PurificApp" /></a>
+      <h4>💧 <a href="https://github.com/Fernando-447/PurificApp">PurificApp — Android Delivery App</a></h4>
+      Native app with 22 screens and 3 roles: customers order water, companies manage products and drivers, drivers complete deliveries. Tested with real users.
+      <br><br>
+      <code>Kotlin</code> <code>Jetpack Compose</code> <code>MVVM</code> <code>Retrofit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fernando-447/PurificApp-API"><img src="./assets/purificapp-api.jpg" alt="PurificApp API" /></a>
+      <h4>⚙️ <a href="https://github.com/Fernando-447/PurificApp-API">PurificApp API — REST Backend</a></h4>
+      41 endpoints for the full order lifecycle, transactional writes with rollback, order audit trail and sales analytics.
+      <br><br>
+      <code>Kotlin</code> <code>Ktor</code> <code>MySQL</code> <code>HikariCP</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fernando-447/7EE2"><img src="./assets/tool-inventory.jpg" alt="Tool Inventory System" /></a>
+      <h4>🧰 <a href="https://github.com/Fernando-447/7EE2">Tool Inventory System — Desktop</a></h4>
+      Inventory and loan management for a university workshop. I designed the MVC + DAO architecture and the 3NF database.
+      <br><br>
+      <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>JDBC</code>
+    </td>
+  </tr>
+</table>
 
-- 🎓 **Formación:** Ingeniería en TI e Innovación Digital · T.S.U. en Desarrollo de Software Multiplataforma — **UTNG**.
-- 🛡️ **Experiencia Laboral:** Becario de Soporte Técnico en **Indra Sistemas México (Minsait)** — diagnóstico y resolución de incidencias en producción, auditoría de endpoints REST con **Postman** y consultas analíticas en **Oracle SQL**.
-- 🚀 **Desarrollo Full-Stack & Móvil:** Construcción del ecosistema **PurificApp** (Android nativo, Backend REST y Web SaaS) y sistemas administrativos de escritorio.
-- 🔐 **Certificaciones e Idiomas:** Certificación en **Ciberseguridad de Google**, **CCNA** (Cisco Networking Academy), **Mendix Rapid Developer**, certificación **DELF B1** en francés.
+---
 
-`✦ ─────────────────────── ⚙️ ─────────────────────── ✦`
+### 🛠️ Tech stack
 
-## 🧩 Stack Tecnológico Completo
+| | |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,js,html,css" height="36" alt="React, Vite, JavaScript, HTML, CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,kotlin,java" height="36" alt="Node.js, Express, Kotlin, Java" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=androidstudio,kotlin" height="36" alt="Android Studio, Kotlin" /> &nbsp; Jetpack Compose · Retrofit · MVVM |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="36" alt="MySQL, MongoDB" /> &nbsp; Oracle SQL |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,linux,idea,vscode" height="36" alt="Git, GitHub, Postman, Linux, IntelliJ IDEA, VS Code" /> |
 
-<div align="center">
+**Practices:** REST API design · JWT & role-based access · MVVM · MVC · DAO · SOLID
 
-### 💻 Lenguajes, Bases de Datos y Entornos
-<img src="https://skillicons.dev/icons?i=kotlin,java,js,py,cs,cpp,html,css,mysql,mongodb,git,linux,ubuntu,vscode,idea,androidstudio,postman,bash&theme=dark&perline=6" alt="Tech Icons" />
+---
 
-<br><br>
+### 📜 Certifications
 
-### 🧱 Frameworks, Backend y Arquitectura
-![Jetpack Compose](https://img.shields.io/badge/Android_%7C_Jetpack_Compose-991B1B?style=for-the-badge&logo=android&logoColor=white)
-![Ktor](https://img.shields.io/badge/Ktor_%7C_Exposed_%7C_Retrofit-111827?style=for-the-badge&logo=kotlin&logoColor=F87171)
-![React](https://img.shields.io/badge/React_%2B_Vite-7F1D1D?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js_%2B_Express-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=F87171)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL_%7C_MySQL_%7C_JDBC-450A0A?style=for-the-badge&logo=oracle&logoColor=FCA5A5)
-![MongoDB](https://img.shields.io/badge/MongoDB_NoSQL-111827?style=for-the-badge&logo=mongodb&logoColor=F87171)
-![Mendix](https://img.shields.io/badge/Mendix_Low--Code-991B1B?style=for-the-badge&logo=siemens&logoColor=white)
-![Architecture](https://img.shields.io/badge/MVVM_·_MVC_·_DAO_·_SOLID-18181B?style=for-the-badge&logo=githubactions&logoColor=F87171)
+- **Mendix Rapid Developer** — Mendix
+- **Google Cybersecurity** (8-course program) — Google · Coursera
+- **CCNA: Introduction to Networks** · **Network Defense** · **Cyber Threat Management** — Cisco Networking Academy
+- **Responsive Web Design** — freeCodeCamp
 
-<br>
+---
 
-### 🔐 Redes, Ciberseguridad e Infraestructura
-![Cisco](https://img.shields.io/badge/Cisco_IOS_(VLAN_%7C_VTP_%7C_SSHv2_%7C_DAI)-7F1D1D?style=for-the-badge&logo=cisco&logoColor=white)
-![Security](https://img.shields.io/badge/Parrot_OS_%7C_VirtualBox_%7C_JWT-450A0A?style=for-the-badge&logo=kalilinux&logoColor=FCA5A5)
-![Servers](https://img.shields.io/badge/Ubuntu_Server_%7C_SSH_%7C_Ollama-0F172A?style=for-the-badge&logo=ubuntu&logoColor=F87171)
-
-</div>
-
-`✦ ─────────────────────── 🚀 ─────────────────────── ✦`
-
-## 📂 Proyectos e Implementaciones
-
-- 📱 **PurificApp — Aplicación Móvil Android:** App nativa desarrollada en **Kotlin** y **Jetpack Compose** bajo arquitectura **MVVM**, con consumo de APIs mediante **Retrofit**, autenticación segura con **JWT** y servicios de geolocalización.
-- ⚙️ **PurificApp-API — Backend & Servicios REST:** API RESTful construida con **Kotlin** y **Ktor**, control de acceso basado en roles, validación de tokens y persistencia relacional con **Exposed**.
-- 🌐 **PurificApp-Web — Plataforma SaaS:** Aplicación web administrativa desarrollada con **React**, **Vite**, **Node.js** y **Express** para la gestión operativa de pedidos, clientes y rutas.
-- 📦 **Sistema de Gestión de Inventario (Escritorio):** Software desarrollado en **Java** implementando arquitectura **MVC + Patrón DAO**, conexión **JDBC** a **MySQL** normalizado y generación de reportes.
-
-`✦ ─────────────────────── 📊 ─────────────────────── ✦`
-
-## 📈 Actividad y Estadísticas
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fernando-447&show_icons=true&title_color=F87171&icon_color=EF4444&text_color=E5E7EB&bg_color=090D16&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fernando-447&layout=compact&title_color=F87171&text_color=E5E7EB&bg_color=090D16&hide_border=true" alt="Top Languages" />
-</div>
-
-`✦ ─────────────────────── 📡 ─────────────────────── ✦`
-
-## 📬 Contacto
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/fernando-vega-negrete">
-    <img src="https://img.shields.io/badge/LINKEDIN-991B1B?style=for-the-badge&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:fvn5520902000@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
-  </a>
-</div>
+<p align="center">
+  <sub>💬 Have a project in mind? Let's talk — <a href="mailto:fvn5520902000@gmail.com">fvn5520902000@gmail.com</a> · Hablo español 🇲🇽</sub>
+</p>
